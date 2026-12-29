@@ -49,9 +49,6 @@ I am currently involved in the following research projects
 a geometric approach to decipher polarization (Leader for CRAN)
 
 ## supervision
-Currently, I am involved in the supervision of
-- [Antonio Fazzi](https://fazziant.github.io/): Postdoctoral fellow, since Nov. 2024, co-supervised with Konstantin Usevich.
-
-
 *Alumni*
+- [Antonio Fazzi](https://fazziant.github.io/): Postdoctoral fellow (2024-2026), co-supervised with Konstantin Usevich.
 - [Saulo Cardoso Barreto](https://scholar.google.fr/citations?user=S5pUT9UAAAAJ&hl=fr): Ph.D. student (2022-2025) co-supervised with Sebastian Miron.
