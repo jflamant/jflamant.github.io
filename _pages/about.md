@@ -21,9 +21,9 @@ social: true  # includes social icons at the bottom of the page
 ---
 <a href="https://cnrs.fr">CNRS</a>, <a href="http://www.cran.univ-lorraine.fr/">CRAN</a>, <a href="https://www.univ-lorraine.fr">Université de Lorraine</a>, Nancy, France.
 
-Welcome !
+Welcome!
 
-I am a CNRS research scientist in Nancy, France. Im a member of the [SiMul research group](https://cran-simul.github.io), the multidimensional signal processing research group in the [BioSiS](http://www.cran.univ-lorraine.fr/francais/themes_rech/biosis/index.php) department at [CRAN](http://www.cran.univ-lorraine.fr/).
+I am a CNRS research scientist in Nancy, France. I'm a member of the [SiMul research group](https://cran-simul.github.io), the multidimensional signal processing research group in the [BioSiS](https://www.cran.univ-lorraine.fr/?action=biosis&lang=en) department at [CRAN](http://www.cran.univ-lorraine.fr/).
 <br/>
 <br/>
 I develop **signal processing theory and methods** to leverage **polarization** properties in physics, focusing on interpretable, geometric and algebraic approaches.
@@ -39,21 +39,17 @@ My research interests include phase retrieval, bivariate signal processing, pola
 <!-- Multiple positions (master, Ph.D. and postdoc) are opened right now, in relation with the research projects above.
 Interested? contact me directly by [email](mailto:julien.flamant@cnrs.fr), joining a CV and a brief statement of interest.
  -->
-Several positions are currently open for Spring 26 (*check out instructions in pdfs on how to apply*)
-- 6 months M2 internship in Nancy, [Acoustics and Signal Processing](/assets/jobs/2026_M2_stage_CRAN_SCRIPPS.pdf), with [Julien Bonnel](https://sioa.ucsd.edu//) (Scripps Institution of Oceanography, UCSD), starting Feb. 2026.
-
-
+There is no funded position available at the moment. If you are interested in my research topics, feel free to contact me by [email](mailto:julien.flamant@cnrs.fr), with a CV and a brief statement of interest.
 
 ## ongoing research projects
 <!-- **News** I have recently been awarded a ANR Young researcher Grant ATEMPORAL, with funding for a master internship followed by a Ph.D., plus a 18 month postdoc, as well as extensive research support for travel. -->
 I am currently involved in the following research projects
 - [**ANR JCJC ATEMPORAL, 2024-2028**](/atemporal): Algebraic and Tensor Methods for Polarimetric Phase Retrieval (PI)
-- [**ANR PRC RICOCHET, 2022-2026**](https://ricochet-anr.github.io): Bivariate signal processing:
+- [**ANR PRC RICOCHET, 2022-2027**](https://ricochet-anr.github.io): Bivariate signal processing:
 a geometric approach to decipher polarization (Leader for CRAN)
 
 ## supervision
 Currently, I am involved in the supervision of
-- [Djahine Bourahla](), Ph.D. student since Nov. 2025, co-supervised with Marc Allain and David Brie.
 - [Antonio Fazzi](https://fazziant.github.io/): Postdoctoral fellow, since Nov. 2024, co-supervised with Konstantin Usevich.
 
 
