@@ -1,0 +1,8 @@
+# Open positions, listed on the home page until the "expires" date (year-month-day).
+# Without any position here, the home page says that there is none at the moment.
+# To add one, copy these lines and remove the "#":
+#
+# - title: Postdoctoral position, 12 months
+#   text: Geometric Bayesian inference for bivariate signals
+#   link: /assets/jobs/name_of_the_file.pdf
+#   expires: 2027-06-30
