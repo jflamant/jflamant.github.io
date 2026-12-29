@@ -3,7 +3,7 @@ layout: default
 title: atemporal
 permalink: /atemporal/
 description:
-nav: true
+nav: false
 nav_order: 4
 ---
 ### **ATEMPORAL: Algebraic and Tensor Methods for Polarimetric Phase Retrieval**

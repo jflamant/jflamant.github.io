@@ -11,6 +11,17 @@ I also maintain a full, up-to-date publication list on <a href ="https://scholar
 <!-- _pages/publications.md -->
 <div class="publications">
 
-  {% bibliography %}
+  {% comment %} Put each type of publication in a section that folds, with the number of entries in its title.
+  Without the word "open" in <details open>, the sections start folded. {% endcomment %}
+  {% capture bibliography %}{% bibliography %}{% endcapture %}
+  {% assign sections = bibliography | split: '<h2 class="bibliography">' %}
+  {% for section in sections offset: 1 %}
+  {% assign parts = section | split: '</h2>' %}
+  {% assign entries = parts[1] | split: '<li>' | size | minus: 1 %}
+  <details open>
+    <summary><h2 class="bibliography">{{ parts[0] }} <span class="count">({{ entries }})</span></h2></summary>
+    {{ parts[1] }}
+  </details>
+  {% endfor %}
 
 </div>

@@ -36,8 +36,10 @@ layout: default
           </div>
           {%- endif %}
 
+          {%- comment -%} Text after the marker in the page goes below the news and the publications {%- endcomment %}
+          {% assign parts = content | split: "<!-- news and publications -->" -%}
           <div class="clearfix">
-            {{ content }}
+            {{ parts[0] }}
           </div>
 
           <!-- News -->
@@ -50,6 +52,12 @@ layout: default
           {% if page.selected_papers -%}
             <h2><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">selected publications</a></h2>
             {%- include selected_papers.html %}
+          {%- endif %}
+
+          {% if parts.size > 1 -%}
+          <div class="clearfix">
+            {{ parts[1] }}
+          </div>
           {%- endif %}
 
           <!-- Social -->

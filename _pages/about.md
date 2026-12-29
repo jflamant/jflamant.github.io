@@ -30,16 +30,7 @@ I develop **signal processing theory and methods** to leverage **polarization** 
 <br/>
 My research interests include phase retrieval, bivariate signal processing, polarimetric imaging, quaternion-valued signal processing, with applications to physical sciences.
 
-<br/>
-<br/>
-
-<!-- <br/> Wanna join our group? We have currently a 12-month postdoctoral researcher position available on [Geometric Bayesian inference for bivariate signals](/assets/jobs/2023postDocRicochetCRAN.pdf), starting anytime in 2023. See also this [master internship](/assets/jobs/2023_internshipMaster.pdf) position. -->
-
-## open positions
-<!-- Multiple positions (master, Ph.D. and postdoc) are opened right now, in relation with the research projects above.
-Interested? contact me directly by [email](mailto:julien.flamant@cnrs.fr), joining a CV and a brief statement of interest.
- -->
-There is no funded position available at the moment. If you are interested in my research topics, feel free to contact me by [email](mailto:julien.flamant@cnrs.fr), with a CV and a brief statement of interest.
+<!-- news and publications -->
 
 ## ongoing research projects
 <!-- **News** I have recently been awarded a ANR Young researcher Grant ATEMPORAL, with funding for a master internship followed by a Ph.D., plus a 18 month postdoc, as well as extensive research support for travel. -->
@@ -52,3 +43,11 @@ a geometric approach to decipher polarization (Leader for CRAN)
 *Alumni*
 - [Antonio Fazzi](https://fazziant.github.io/): Postdoctoral fellow (2024-2026), co-supervised with Konstantin Usevich.
 - [Saulo Cardoso Barreto](https://scholar.google.fr/citations?user=S5pUT9UAAAAJ&hl=fr): Ph.D. student (2022-2025) co-supervised with Sebastian Miron.
+
+<!-- <br/> Wanna join our group? We have currently a 12-month postdoctoral researcher position available on [Geometric Bayesian inference for bivariate signals](/assets/jobs/2023postDocRicochetCRAN.pdf), starting anytime in 2023. See also this [master internship](/assets/jobs/2023_internshipMaster.pdf) position. -->
+
+## open positions
+<!-- Multiple positions (master, Ph.D. and postdoc) are opened right now, in relation with the research projects above.
+Interested? contact me directly by [email](mailto:julien.flamant@cnrs.fr), joining a CV and a brief statement of interest.
+ -->
+There is no funded position available at the moment. If you are interested in my research topics, feel free to contact me by [email](mailto:julien.flamant@cnrs.fr), with a CV and a brief statement of interest.
