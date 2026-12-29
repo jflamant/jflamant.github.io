@@ -54,6 +54,8 @@ For any of the positions below, contact me directly by [email](mailto:julien.fla
 - [24 month postdoctoral research fellow position](../assets/jobs/postdocOfferAtemporal2024.pdf), with [Konstantin Usevich](http://w3.cran.univ-lorraine.fr/perso/konstantin.usevich/) <span style="color:green"> [fulfilled] </span>
 
 #### **Papers associated to the project**
+{% reference fazzi2026recovering %}
+
 {% reference flamant2024polarimetric %}
 
 {% reference fazzi2025signal %}
