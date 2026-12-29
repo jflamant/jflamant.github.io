@@ -9,6 +9,9 @@ on:
     branches:
       - master
       - main
+  schedule: # monthly, so that finished projects and expired positions are updated
+    - cron: "43 5 1 * *"
+  workflow_dispatch: # button "Run workflow" in the Actions tab
 
 jobs:
   deploy:

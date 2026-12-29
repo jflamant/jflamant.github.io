@@ -1,0 +1,10 @@
+# Cases already reported by the monthly update (bin/update_site.py and bin/check_links.py).
+# They are not reported again. Delete a line to see the case again next month.
+# To refuse a paper for good, add its identifier here: doi:..., hal:... or arxiv:...
+other-doi:10.1109/ssp64130.2025.1107331  # not the DOI of flores2025damped
+hal:hal-03883748  # Du traitement du signal bivarié à l’analyse de la polarisation de la vitesse particulaire en acoustique sous-marine (talk without proceedings, according to HAL)
+doi:10.1121/10.0045542  # When do we need to measure acoustic particle motion for marine soundscape studies? Lessons learned using compact hydrophone arrays throughout the Western Atlantic (conference abstract)
+doi:10.60527/f54e-b676  # Décompositions tensorielles de rang faible pour l’imagerie polarimétrique (other)
+title:single-shot-polarization-resolved-microscopy-of-nanomaterials  # Single-shot polarization-resolved microscopy of nanomaterials (no DOI, HAL or arXiv identifier)
+doi:10.1121/10.0016138  # Polarization spectrograms: Unraveling the polarization of ocean acoustic normal modes using the Stokes framework (conference abstract)
+link:http://pierrechainais.ec-lille.fr  # broken link

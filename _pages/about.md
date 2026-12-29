@@ -32,12 +32,15 @@ My research interests include phase retrieval, bivariate signal processing, pola
 
 <!-- news and publications -->
 
+{% assign projects = site.projects | where: "category", "current" | sort: "importance" -%}
+{% if projects.size > 0 -%}
 ## ongoing research projects
 <!-- **News** I have recently been awarded a ANR Young researcher Grant ATEMPORAL, with funding for a master internship followed by a Ph.D., plus a 18 month postdoc, as well as extensive research support for travel. -->
 I am currently involved in the following research projects
-- [**ANR JCJC ATEMPORAL, 2024-2028**](/atemporal): Algebraic and Tensor Methods for Polarimetric Phase Retrieval (PI)
-- [**ANR PRC RICOCHET, 2022-2027**](https://ricochet-anr.github.io): Bivariate signal processing:
-a geometric approach to decipher polarization (Leader for CRAN)
+{% for project in projects -%}
+- {{ project.home }}
+{% endfor -%}
+{% endif %}
 
 ## supervision
 *Alumni*
@@ -50,4 +53,11 @@ a geometric approach to decipher polarization (Leader for CRAN)
 <!-- Multiple positions (master, Ph.D. and postdoc) are opened right now, in relation with the research projects above.
 Interested? contact me directly by [email](mailto:julien.flamant@cnrs.fr), joining a CV and a brief statement of interest.
  -->
+{% if site.data.positions.size > 0 -%}
+{% for position in site.data.positions -%}
+- [**{{ position.title }}**]({{ position.link }}): {{ position.text }} (until {{ position.expires | date: "%B %-d, %Y" }})
+{% endfor %}
+Interested? Contact me by [email](mailto:julien.flamant@cnrs.fr), with a CV and a brief statement of interest.
+{% else -%}
 There is no funded position available at the moment. If you are interested in my research topics, feel free to contact me by [email](mailto:julien.flamant@cnrs.fr), with a CV and a brief statement of interest.
+{% endif %}
